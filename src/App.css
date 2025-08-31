@@ -1,0 +1,121 @@
+/* Background: #F9FAFB (light grayish white)
+
+Primary: #2563EB (blue – buttons, highlights)
+
+Secondary: #10B981 (green – success states)
+
+Text: #111827 (near black for readability)
+
+Accent: #F59E0B (amber – warnings, important tasks
+
+2. Dark Mode (Focus mode)
+
+Background: #111827 (deep slate)
+
+Primary: #3B82F6 (blue for active buttons)
+
+Secondary: #6EE7B7 (teal for success/completed)
+
+Text: #F9FAFB (white)
+
+Accent: #F472B6 (pink highlight)
+} */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+
+}
+
+body{
+  width: 100vw;
+  height: 100vh;
+  /* background: #92400E; */
+  background: #111827;
+  color: white;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.wrapper{
+  max-width: 400px;
+  height: 20rem;
+  width: 30rem;
+  background: #ffffff;
+  color: #000000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+
+border: 1px solid rgba(255, 255, 255, 0.3);}
+
+p{
+  color: #000000c9;
+}
+
+h2{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.option{
+  padding: .5rem 1rem;
+  width: 100%;
+  margin: .5rem 0;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  border: 1px solid rgba(63, 62, 62, 0.3);
+  border-radius: 20px;
+  transition: .35s ease;
+
+}
+
+.option:hover,.option.selected{
+  background: #111827;
+  color: #ffffff;
+  border: 1px solid;
+  box-shadow: 0 0 20px #3b83f6b6;
+}
+
+.nav-btns{
+  width: 100%;
+  display: flex;
+  margin-top: .75rem;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-btns button,.restart-btn{
+  padding: .25rem .75rem;
+  background: #111827;
+  border: 1px solid rgba(0, 0, 0, 0.952)
+  ;
+  cursor: pointer;
+  color: #ffffff;
+  transition: .5s ease;
+
+}
+
+.nav-btns button:hover{
+  transform: translate(2px,-5px);
+  box-shadow: -2px 2px 2px black;
+}
+
+:disabled{
+  background: transparent !important;
+  color: #000000 !important;
+  cursor: default !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
